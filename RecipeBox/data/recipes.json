@@ -1,0 +1,328 @@
+[
+  {
+    "id": 1,
+    "name": "Phở bò",
+    "category": "Món chính",
+    "cuisine": "Việt Nam",
+    "time": 90,
+    "difficulty": "Khó",
+    "servings": 4,
+    "favorite": true,
+    "image": "assets/images/pho-bo.svg",
+    "ingredients": [
+      "500g thịt bò tái và nạm",
+      "1kg xương ống bò",
+      "400g bánh phở tươi",
+      "1 củ gừng lớn nướng thơm",
+      "2 củ hành tím nướng",
+      "3 hoa hồi, 1 thanh quế, 3 thảo quả",
+      "Hành lá, ngò gai, rau húng quế",
+      "Giá đỗ, chanh tươi, ớt sừng",
+      "3 muỗng canh nước mắm ngon, muối hạt"
+    ],
+    "notes": "Ninh xương bò lửa nhỏ cùng gừng, hành nướng và gia vị hồi quế cho nước dùng trong, ngọt thanh. Trụng bánh phở, xếp thịt bò tái mỏng rồi chan nước dùng thật sôi."
+  },
+  {
+    "id": 2,
+    "name": "Bún chả",
+    "category": "Món chính",
+    "cuisine": "Việt Nam",
+    "time": 45,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "favorite": true,
+    "image": "assets/images/bun-cha.svg",
+    "ingredients": [
+      "400g thịt ba chỉ thái lát mỏng",
+      "300g thịt nạc vai xay",
+      "600g bún tươi",
+      "3 muỗng canh nước mắm",
+      "2 muỗng canh đường nâu",
+      "1 củ tỏi băm, 2 củ hành tím băm",
+      "Đu đủ xanh và cà rốt ngâm chua ngọt",
+      "Rau sống ăn kèm (xà lách, tía tô, kinh giới)"
+    ],
+    "notes": "Ướp thịt với hành tỏi, nước mắm, đường và chút tiêu ít nhất 20 phút rồi nướng vàng xém cạnh. Pha nước chấm chua ngọt ấm nóng, thêm đồ chua giòn."
+  },
+  {
+    "id": 3,
+    "name": "Cơm tấm",
+    "category": "Món chính",
+    "cuisine": "Việt Nam",
+    "time": 50,
+    "difficulty": "Vừa",
+    "servings": 2,
+    "favorite": false,
+    "image": "assets/images/com-tam.svg",
+    "ingredients": [
+      "2 chén gạo tấm",
+      "2 miếng sườn cốt lết",
+      "2 quả trứng gà",
+      "1 cây sả băm, 2 tép tỏi băm",
+      "2 muỗng canh mật ong",
+      "2 muỗng canh nước mắm",
+      "Hành lá và dầu ăn làm mỡ hành",
+      "Dưa leo, cà chua cắt lát"
+    ],
+    "notes": "Dần nhẹ miếng sườn, ướp mật ong, sả tỏi và nước mắm rồi nướng vừa chín tới để thịt mềm ẩm. Dùng nóng kèm trứng ốp la, mỡ hành và nước mắm kẹo."
+  },
+  {
+    "id": 4,
+    "name": "Mì Ý",
+    "category": "Món chính",
+    "cuisine": "Châu Âu",
+    "time": 35,
+    "difficulty": "Vừa",
+    "servings": 2,
+    "favorite": false,
+    "image": "assets/images/mi-y.svg",
+    "ingredients": [
+      "200g mì spaghetti khô",
+      "250g thịt bò xay",
+      "300g cà chua chín hoặc sốt cà chua",
+      "1/2 củ hành tây băm nhỏ",
+      "2 tép tỏi băm",
+      "2 muỗng canh dầu ô liu",
+      "Lá húng tây tươi và phô mai Parmesan bào"
+    ],
+    "notes": "Xào thơm hành tỏi với dầu ô liu, đảo thịt bò săn lại rồi om cùng sốt cà chua trong 15 phút. Luộc mì vừa chín tới (al dente) và rắc Parmesan khi dọn ra đĩa."
+  },
+  {
+    "id": 5,
+    "name": "Gỏi cuốn",
+    "category": "Món phụ",
+    "cuisine": "Việt Nam",
+    "time": 25,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "favorite": true,
+    "image": "assets/images/goi-cuon.svg",
+    "ingredients": [
+      "12 lá bánh tráng gạo mỏng",
+      "250g tôm tươi luộc chín, bóc vỏ",
+      "200g thịt nạc vai luộc thái mỏng",
+      "200g bún tươi",
+      "Xà lách, rau thơm, lá hẹ tươi",
+      "3 muỗng canh tương đen",
+      "2 muỗng canh bơ đậu phộng và lạc rang giã dập"
+    ],
+    "notes": "Làm ẩm nhẹ bánh tráng, lần lượt xếp xà lách, rau thơm, bún, thịt và tôm chẻ đôi rồi cuốn chặt tay. Chấm kèm tương đen bơ đậu phộng rắc lạc rang."
+  },
+  {
+    "id": 6,
+    "name": "Chả giò",
+    "category": "Món phụ",
+    "cuisine": "Việt Nam",
+    "time": 40,
+    "difficulty": "Vừa",
+    "servings": 4,
+    "favorite": false,
+    "image": "assets/images/cha-gio.svg",
+    "ingredients": [
+      "250g thịt heo xay",
+      "100g tôm băm nhỏ",
+      "50g miến dong ngâm mềm, cắt ngắn",
+      "30g mộc nhĩ và nấm hương băm",
+      "1 củ cà rốt nhỏ bào sợi",
+      "1 quả trứng gà",
+      "12 lá bánh đa nem giòn",
+      "Dầu ăn để chiên"
+    ],
+    "notes": "Trộn đều nhân với chút tiêu và nước mắm, cuốn gọn vừa tay không quá chặt. Chiên hai lửa cho lớp vỏ vàng ruộm, giữ độ giòn lâu khi ăn kèm nước mắm chua ngọt."
+  },
+  {
+    "id": 7,
+    "name": "Salad Caesar",
+    "category": "Món phụ",
+    "cuisine": "Châu Âu",
+    "time": 15,
+    "difficulty": "Dễ",
+    "servings": 2,
+    "favorite": false,
+    "image": "assets/images/salad-caesar.svg",
+    "ingredients": [
+      "1 búp xà lách Romaine giòn",
+      "150g ức gà áp chảo cắt lát",
+      "1 chén bánh mì nướng giòn (croutons)",
+      "40g phô mai Parmesan bào mỏng",
+      "3 muỗng canh sốt Caesar",
+      "6 quả cà chua bi cắt đôi",
+      "1/2 muỗng cà phê tiêu đen mới xay"
+    ],
+    "notes": "Rửa sạch và vắt thật ráo xà lách để sốt bám đều lá. Trộn nhẹ tay với gà ấm, cà chua bi, bánh mì nướng giòn và rắc phô mai Parmesan trước khi dùng."
+  },
+  {
+    "id": 8,
+    "name": "Khoai tây chiên",
+    "category": "Món phụ",
+    "cuisine": "Châu Âu",
+    "time": 25,
+    "difficulty": "Dễ",
+    "servings": 3,
+    "favorite": false,
+    "image": "assets/images/khoai-tay-chien.svg",
+    "ingredients": [
+      "500g khoai tây ruột vàng",
+      "1 muỗng cà phê muối tinh",
+      "2 muỗng canh bột bắp mỏng",
+      "Dầu thực vật để chiên",
+      "Tương cà và lá hương thảo khô (tùy chọn)"
+    ],
+    "notes": "Cắt khoai thanh đều nhau, ngâm nước muối loãng 15 phút rồi thấm thật khô. Áo nhẹ lớp bột bắp và chiên hai lần để bên ngoài giòn rụm, bên trong bùi mềm."
+  },
+  {
+    "id": 9,
+    "name": "Bánh flan",
+    "category": "Tráng miệng",
+    "cuisine": "Châu Âu",
+    "time": 65,
+    "difficulty": "Vừa",
+    "servings": 6,
+    "favorite": true,
+    "image": "assets/images/banh-flan.svg",
+    "ingredients": [
+      "4 quả trứng gà tươi",
+      "400ml sữa tươi không đường",
+      "100ml sữa đặc có đường",
+      "120g đường cát trắng",
+      "1/2 quả chanh vắt lấy nước cốt",
+      "1 muỗng cà phê tinh chất vani"
+    ],
+    "notes": "Thắng đường thành caramel màu hổ phách, tráng đều đáy khuôn. Khuấy nhẹ hỗn hợp trứng sữa rồi lọc qua rây hai lần, hấp lửa thật nhỏ để bánh mịn không bị rỗ."
+  },
+  {
+    "id": 10,
+    "name": "Chè đậu xanh",
+    "category": "Tráng miệng",
+    "cuisine": "Việt Nam",
+    "time": 60,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "favorite": false,
+    "image": "assets/images/che-dau-xanh.svg",
+    "ingredients": [
+      "200g đậu xanh cà vỏ",
+      "120g đường cát hoặc đường phèn",
+      "200ml nước cốt dừa béo",
+      "2 muỗng canh bột sắn dây hoặc bột năng",
+      "3 lá dứa tươi rửa sạch",
+      "1/4 muỗng cà phê muối"
+    ],
+    "notes": "Ngâm đậu xanh 2 giờ rồi nấu mềm cùng lá dứa cho dậy mùi thơm. Khuấy đường vừa ngọt thanh, thêm bột sắn pha loãng tạo độ sánh nhẹ và chan nước cốt dừa khi ăn."
+  },
+  {
+    "id": 11,
+    "name": "Tiramisu",
+    "category": "Tráng miệng",
+    "cuisine": "Châu Âu",
+    "time": 30,
+    "difficulty": "Vừa",
+    "servings": 6,
+    "favorite": false,
+    "image": "assets/images/tiramisu.svg",
+    "ingredients": [
+      "250g phô mai mascarpone",
+      "200ml kem tươi whipping cream",
+      "18 chiếc bánh sampa (ladyfingers)",
+      "150ml cà phê espresso để nguội",
+      "60g đường bột",
+      "2 muỗng canh bột ca cao nguyên chất"
+    ],
+    "notes": "Đánh bông nhẹ kem tươi với đường bột rồi trộn quyện cùng mascarpone. Nhúng nhanh bánh sampa vào cà phê, xếp xen kẽ lớp kem và rây bột ca cao phủ mặt trước khi làm lạnh."
+  },
+  {
+    "id": 12,
+    "name": "Panna cotta",
+    "category": "Tráng miệng",
+    "cuisine": "Châu Âu",
+    "time": 20,
+    "difficulty": "Dễ",
+    "servings": 4,
+    "favorite": false,
+    "image": "assets/images/panna-cotta.svg",
+    "ingredients": [
+      "300ml kem tươi whipping cream",
+      "150ml sữa tươi không đường",
+      "50g đường trắng",
+      "6g bột gelatin ngâm nước lạnh",
+      "1 muỗng cà phê tinh chất vani",
+      "100g dâu tây và việt quất làm sốt"
+    ],
+    "notes": "Đun nóng nhẹ sữa, kem tươi và đường cho vừa tan, không đun sôi. Tắt bếp, hòa tan gelatin và vani, rót khuôn làm lạnh 4 giờ rồi rưới sốt quả mọng khi thưởng thức."
+  },
+  {
+    "id": 13,
+    "name": "Cà phê sữa đá",
+    "category": "Đồ uống",
+    "cuisine": "Việt Nam",
+    "time": 10,
+    "difficulty": "Dễ",
+    "servings": 1,
+    "favorite": true,
+    "image": "assets/images/ca-phe-sua-da.svg",
+    "ingredients": [
+      "25g cà phê rang xay nguyên chất",
+      "30ml sữa đặc có đường",
+      "80ml nước sôi 92–95°C",
+      "1 ly đá viên già"
+    ],
+    "notes": "Tráng phin nóng, ủ bột cà phê với 20ml nước sôi trong 30 giây cho nở đều rồi rót phần nước còn lại. Khuấy đều cà phê nóng với sữa đặc trước khi thêm đá."
+  },
+  {
+    "id": 14,
+    "name": "Trà đào",
+    "category": "Đồ uống",
+    "cuisine": "Châu Á",
+    "time": 15,
+    "difficulty": "Dễ",
+    "servings": 2,
+    "favorite": false,
+    "image": "assets/images/tra-dao.svg",
+    "ingredients": [
+      "2 túi trà đen hoặc trà ô long",
+      "4 lát đào ngâm cắt múi",
+      "40ml siro đào hoặc nước ngâm đào",
+      "2 cây sả đập dập",
+      "1/2 quả chanh vàng, lá bạc hà và đá viên"
+    ],
+    "notes": "Hãm trà cùng sả đập dập trong 5 phút để hương thơm dịu nhẹ. Để nguội bớt, pha với nước ngâm đào, chút nước cốt chanh và trang trí bằng lát đào tươi."
+  },
+  {
+    "id": 15,
+    "name": "Matcha latte",
+    "category": "Đồ uống",
+    "cuisine": "Châu Á",
+    "time": 8,
+    "difficulty": "Dễ",
+    "servings": 1,
+    "favorite": false,
+    "image": "assets/images/matcha-latte.svg",
+    "ingredients": [
+      "4g bột matcha Nhật Bản",
+      "40ml nước ấm khoảng 75°C",
+      "160ml sữa tươi không đường",
+      "15ml mật ong hoặc siro đường",
+      "Đá viên (nếu uống lạnh)"
+    ],
+    "notes": "Rây mịn bột matcha để không bị vón cục, đánh đều với nước ấm bằng chổi chasen đến khi nổi bọt mịn. Rót từ từ lên ly sữa tươi lạnh để tạo tầng đẹp mắt."
+  },
+  {
+    "id": 16,
+    "name": "Sinh tố bơ",
+    "category": "Đồ uống",
+    "cuisine": "Việt Nam",
+    "time": 5,
+    "difficulty": "Dễ",
+    "servings": 2,
+    "favorite": false,
+    "image": "assets/images/sinh-to-bo.svg",
+    "ingredients": [
+      "1 quả bơ sáp chín tới",
+      "150ml sữa tươi không đường",
+      "40ml sữa đặc có đường",
+      "1 chén nhỏ đá bào hoặc đá viên",
+      "1/2 muỗng cà phê nước cốt chanh"
+    ],
+    "notes": "Múc phần thịt bơ sát vỏ, bỏ phần xơ đen để sinh tố không đắng. Xay mịn cùng sữa tươi, sữa đặc và đá; thêm vài giọt chanh để giữ màu xanh tươi ngon."
+  }
+]
