@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f4efe4"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#d4ccb8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Plate shadow -->
+  <ellipse cx="160" cy="144" rx="108" ry="34" fill="#dfd7c6"/>
+  <!-- Plate -->
+  <ellipse cx="160" cy="126" rx="108" ry="44" fill="#fffdf8" stroke="#c7bfa8" stroke-width="2"/>
+  <ellipse cx="160" cy="126" rx="90" ry="34" fill="#f2ece0"/>
+  <!-- Broken rice dome -->
+  <ellipse cx="122" cy="116" rx="44" ry="26" fill="#fcfaf2"/>
+  <ellipse cx="122" cy="110" rx="34" ry="18" fill="#ffffff"/>
+  <!-- Scallion oil on rice -->
+  <circle cx="114" cy="104" r="3" fill="#527a39"/>
+  <circle cx="126" cy="108" r="2.5" fill="#658f49"/>
+  <circle cx="120" cy="115" r="2.5" fill="#527a39"/>
+  <circle cx="134" cy="102" r="2.2" fill="#658f49"/>
+  <!-- Grilled pork chop -->
+  <path d="M148 118 Q170 86 218 98 Q242 110 228 134 Q198 150 158 138 Z" fill="#8f4624"/>
+  <path d="M158 116 Q178 96 212 104 Q228 112 218 128 Q194 140 164 132 Z" fill="#b46032"/>
+  <!-- Grill marks -->
+  <line x1="170" y1="106" x2="186" y2="128" stroke="#612c14" stroke-width="3" stroke-linecap="round"/>
+  <line x1="188" y1="104" x2="204" y2="126" stroke="#612c14" stroke-width="3" stroke-linecap="round"/>
+  <line x1="206" y1="108" x2="216" y2="122" stroke="#612c14" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Fried egg (ốp la) -->
+  <path d="M126 142 Q122 122 148 124 Q172 120 176 140 Q174 156 150 156 Q128 156 126 142 Z" fill="#fffef9" stroke="#e4d6b9" stroke-width="2"/>
+  <circle cx="152" cy="140" r="11" fill="#e9a32d"/>
+  <circle cx="149" cy="136" r="3.5" fill="#f7c865"/>
+  <!-- Cucumber & tomato slices -->
+  <ellipse cx="90" cy="136" rx="14" ry="9" fill="#5e8740"/>
+  <ellipse cx="90" cy="136" rx="10" ry="6" fill="#a8c97a"/>
+  <ellipse cx="106" cy="146" rx="14" ry="9" fill="#c84c31"/>
+  <ellipse cx="106" cy="146" rx="10" ry="5.5" fill="#df6e52"/>
+  <!-- Small sauce bowl -->
+  <ellipse cx="256" cy="66" rx="22" ry="12" fill="#4a5d3b"/>
+  <ellipse cx="256" cy="63" rx="18" ry="8" fill="#d99441"/>
+</svg>

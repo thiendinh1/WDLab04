@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f5efe4"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#d8ccb7" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadow -->
+  <ellipse cx="158" cy="154" rx="108" ry="22" fill="#e1d6c2"/>
+  <!-- Plate -->
+  <ellipse cx="158" cy="134" rx="106" ry="36" fill="#fffdf8" stroke="#cbbda7" stroke-width="2"/>
+  <!-- Lettuce bed -->
+  <path d="M84 134 Q78 112 104 114 Q122 102 142 116 Q168 102 190 116 Q216 108 228 128 Q208 148 160 150 Q106 150 84 134 Z" fill="#6e934e"/>
+  <path d="M98 134 Q108 118 134 126 Q160 114 190 128 Q210 126 218 136 Q180 148 126 146 Z" fill="#82a860"/>
+  <!-- Fried spring roll 1 -->
+  <g transform="rotate(-14 138 118)">
+    <rect x="82" y="104" width="114" height="28" rx="12" fill="#c77b2e"/>
+    <rect x="86" y="108" width="106" height="16" rx="8" fill="#d9943e"/>
+    <line x1="94" y1="112" x2="178" y2="112" stroke="#ebba67" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Fried spring roll 2 -->
+  <g transform="rotate(8 176 122)">
+    <rect x="120" y="106" width="116" height="30" rx="13" fill="#be7027"/>
+    <rect x="124" y="110" width="108" height="18" rx="9" fill="#d9923d"/>
+    <line x1="134" y1="115" x2="218" y2="115" stroke="#ebb966" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Cut roll showing filling -->
+  <g transform="rotate(-6 156 140)">
+    <rect x="108" y="128" width="76" height="26" rx="10" fill="#c1732a"/>
+    <rect x="112" y="131" width="66" height="14" rx="7" fill="#dc9842"/>
+    <ellipse cx="182" cy="141" rx="9" ry="12" fill="#8b5a34"/>
+    <circle cx="180" cy="138" r="2.5" fill="#e69244"/>
+    <circle cx="184" cy="144" r="2.2" fill="#5e7f42"/>
+    <circle cx="181" cy="146" r="2" fill="#f5e7c9"/>
+  </g>
+  <!-- Chili sauce bowl -->
+  <ellipse cx="252" cy="64" rx="24" ry="13" fill="#4a5d3b"/>
+  <ellipse cx="252" cy="60" rx="19" ry="9" fill="#cf4a2d"/>
+  <circle cx="246" cy="59" r="2" fill="#f2d6c6"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f6efe3"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#dbceb9" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadows -->
+  <ellipse cx="144" cy="166" rx="68" ry="12" fill="#e1d6c3"/>
+  <ellipse cx="238" cy="162" rx="34" ry="8" fill="#e1d6c3"/>
+  <!-- Golden fries sticking out -->
+  <rect x="102" y="42" width="14" height="84" rx="4" transform="rotate(-14 102 42)" fill="#e3a93d"/>
+  <rect x="122" y="34" width="14" height="90" rx="4" transform="rotate(-5 122 34)" fill="#f0bd55"/>
+  <rect x="142" y="38" width="14" height="88" rx="4" transform="rotate(3 142 38)" fill="#daa036"/>
+  <rect x="160" y="42" width="14" height="84" rx="4" transform="rotate(10 160 42)" fill="#f2c461"/>
+  <rect x="178" y="54" width="13" height="74" rx="4" transform="rotate(18 178 54)" fill="#e1a639"/>
+  <rect x="114" y="56" width="13" height="68" rx="4" transform="rotate(-10 114 56)" fill="#efc058"/>
+  <rect x="150" y="50" width="13" height="72" rx="4" transform="rotate(-2 150 50)" fill="#e8b246"/>
+  <!-- Paper cone / terracotta cup -->
+  <path d="M90 96 Q144 114 198 96 L180 168 Q144 174 108 168 Z" fill="#b85838"/>
+  <path d="M90 96 Q144 114 198 96 L194 112 Q144 128 94 112 Z" fill="#fffdf8"/>
+  <!-- Subtle stripes on cup -->
+  <line x1="126" y1="120" x2="132" y2="168" stroke="#9c4327" stroke-width="4" opacity="0.5"/>
+  <line x1="162" y1="120" x2="156" y2="168" stroke="#9c4327" stroke-width="4" opacity="0.5"/>
+  <!-- Sea salt & rosemary specks -->
+  <circle cx="136" cy="54" r="2" fill="#fffdf5"/>
+  <circle cx="164" cy="64" r="2" fill="#fffdf5"/>
+  <circle cx="122" cy="70" r="1.8" fill="#527a39"/>
+  <!-- Ketchup ramekin -->
+  <path d="M210 132 L266 132 L260 162 Q238 166 216 162 Z" fill="#4a5d3b"/>
+  <ellipse cx="238" cy="132" rx="28" ry="10" fill="#fffdf8"/>
+  <ellipse cx="238" cy="131" rx="22" ry="7" fill="#c94228"/>
+</svg>

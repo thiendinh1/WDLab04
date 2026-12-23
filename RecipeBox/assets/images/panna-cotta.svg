@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f6eff0"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#dec8c8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadow -->
+  <ellipse cx="160" cy="158" rx="92" ry="20" fill="#e4d2d2"/>
+  <!-- Plate -->
+  <ellipse cx="160" cy="144" rx="94" ry="26" fill="#fffdf8" stroke="#d1c0c0" stroke-width="2"/>
+  <!-- Berry coulis pool -->
+  <ellipse cx="160" cy="142" rx="64" ry="15" fill="#b8424d" opacity="0.82"/>
+  <!-- Cream panna cotta dome -->
+  <path d="M104 138 L118 76 Q160 66 202 76 L216 138 Q160 156 104 138 Z" fill="#fffaf0"/>
+  <path d="M118 76 Q124 114 112 138 Q134 146 150 146 L146 72 Q128 73 118 76 Z" fill="#f4ebdb" opacity="0.8"/>
+  <!-- Vanilla specks -->
+  <circle cx="136" cy="116" r="1.2" fill="#9c8a72"/>
+  <circle cx="168" cy="108" r="1.2" fill="#9c8a72"/>
+  <circle cx="182" cy="128" r="1.2" fill="#9c8a72"/>
+  <circle cx="148" cy="134" r="1.1" fill="#9c8a72"/>
+  <!-- Berry sauce dripping on top -->
+  <path d="M118 76 Q160 62 202 76 L204 92 Q192 84 182 104 Q174 116 164 90 Q150 82 138 100 Q128 110 120 90 Z" fill="#a83344"/>
+  <ellipse cx="160" cy="76" rx="42" ry="11" fill="#c44455"/>
+  <!-- Strawberry & blueberries -->
+  <path d="M150 74 Q146 54 162 46 Q178 54 174 74 Q162 80 150 74 Z" fill="#c93838"/>
+  <path d="M152 50 Q162 44 172 50 Q162 56 152 50 Z" fill="#4f7a3c"/>
+  <circle cx="142" cy="72" r="7" fill="#3f4c7d"/>
+  <circle cx="140" cy="70" r="2" fill="#7c8ac0"/>
+  <circle cx="180" cy="73" r="6.5" fill="#4a588f"/>
+  <circle cx="178" cy="71" r="1.8" fill="#8d9bd1"/>
+  <!-- Mint leaf -->
+  <path d="M174 52 Q190 36 206 46 Q190 60 174 52 Z" fill="#537c3d"/>
+</svg>

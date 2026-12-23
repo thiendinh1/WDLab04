@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#eef1e8"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#cfd5c4" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Plate shadow -->
+  <ellipse cx="160" cy="154" rx="112" ry="20" fill="#d8ddd0"/>
+  <!-- Ceramic oblong plate -->
+  <rect x="44" y="92" width="232" height="68" rx="34" fill="#fffdf8" stroke="#c5cbb8" stroke-width="2"/>
+  <rect x="58" y="102" width="204" height="48" rx="24" fill="#f3f0e7"/>
+  <!-- Spring Roll 1 (back) -->
+  <g transform="rotate(-12 146 106)">
+    <rect x="82" y="88" width="128" height="36" rx="18" fill="#fbf8ef" stroke="#d5ccb4" stroke-width="1.8"/>
+    <ellipse cx="114" cy="106" rx="16" ry="11" fill="#5e8a45" opacity="0.72"/>
+    <ellipse cx="148" cy="106" rx="14" ry="10" fill="#d96b45" opacity="0.88"/>
+    <ellipse cx="174" cy="106" rx="12" ry="10" fill="#e28761" opacity="0.82"/>
+    <ellipse cx="86" cy="106" rx="8" ry="16" fill="#ebe3cf"/>
+  </g>
+  <!-- Spring Roll 2 (front) -->
+  <g transform="rotate(-4 166 128)">
+    <rect x="96" y="110" width="136" height="38" rx="19" fill="#fdfbf4" stroke="#cfc6ad" stroke-width="1.8"/>
+    <rect x="108" y="122" width="112" height="14" rx="7" fill="#6f9452" opacity="0.38"/>
+    <ellipse cx="132" cy="129" rx="14" ry="10" fill="#cc5934" opacity="0.9"/>
+    <ellipse cx="164" cy="129" rx="15" ry="10" fill="#d97149" opacity="0.92"/>
+    <ellipse cx="196" cy="129" rx="12" ry="9" fill="#527b3c" opacity="0.8"/>
+    <!-- Shine line -->
+    <line x1="112" y1="117" x2="212" y2="117" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <!-- Peanut dipping sauce bowl -->
+  <ellipse cx="250" cy="68" rx="28" ry="15" fill="#4a5d3b"/>
+  <ellipse cx="250" cy="64" rx="23" ry="11" fill="#9c6638"/>
+  <circle cx="242" cy="62" r="2.5" fill="#e3c396"/>
+  <circle cx="254" cy="65" r="2.2" fill="#e3c396"/>
+  <circle cx="260" cy="60" r="2" fill="#c94228"/>
+  <!-- Mint sprig -->
+  <path d="M58 70 Q46 50 66 48 Q74 64 58 70 Z" fill="#567d3d"/>
+  <path d="M62 72 Q78 58 88 72 Q74 82 62 72 Z" fill="#6e9652"/>
+</svg>

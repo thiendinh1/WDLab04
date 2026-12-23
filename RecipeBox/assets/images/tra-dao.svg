@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f8efe5"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#e2cfb9" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadow -->
+  <ellipse cx="160" cy="168" rx="54" ry="11" fill="#e5d4c0"/>
+  <!-- Glass body -->
+  <path d="M112 60 L208 60 L196 164 Q160 172 124 164 Z" fill="#fffdf8" stroke="#cdbda8" stroke-width="2"/>
+  <!-- Peach iced tea liquid -->
+  <path d="M115 74 L205 74 L194 160 Q160 168 126 160 Z" fill="#db7c39"/>
+  <path d="M115 74 L205 74 L200 116 L120 116 Z" fill="#e69748"/>
+  <!-- Peach slices inside -->
+  <path d="M130 138 Q126 112 152 114 Q158 134 130 138 Z" fill="#f5b85b"/>
+  <path d="M168 144 Q190 124 186 102 Q160 112 168 144 Z" fill="#f0a846"/>
+  <!-- Ice cubes -->
+  <rect x="128" y="80" width="24" height="22" rx="4" transform="rotate(-10 128 80)" fill="#fff8ea" opacity="0.68"/>
+  <rect x="162" y="78" width="26" height="22" rx="4" transform="rotate(14 162 78)" fill="#fff8ea" opacity="0.62"/>
+  <!-- Rim -->
+  <ellipse cx="160" cy="60" rx="48" ry="9" fill="#fffdf8" stroke="#cdbda8" stroke-width="1.8"/>
+  <ellipse cx="160" cy="60" rx="42" ry="6" fill="#ebad5c"/>
+  <!-- Lemongrass stalk -->
+  <line x1="176" y1="128" x2="226" y2="26" stroke="#789c4f" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="176" y1="128" x2="226" y2="26" stroke="#a6c478" stroke-width="2" stroke-linecap="round"/>
+  <!-- Peach wedge on rim -->
+  <path d="M108 58 A22 22 0 0 1 134 40 L124 62 Z" fill="#e87a3d"/>
+  <path d="M111 58 A18 18 0 0 1 131 44 L123 60 Z" fill="#f8b95c"/>
+  <!-- Mint sprig -->
+  <path d="M150 56 Q138 38 156 32 Q162 46 150 56 Z" fill="#4f7c3c"/>
+  <path d="M154 56 Q168 42 178 52 Q166 64 154 56 Z" fill="#68964e"/>
+  <!-- Glass shine -->
+  <line x1="126" y1="82" x2="132" y2="154" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+</svg>

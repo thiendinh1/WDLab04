@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f3efe2"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#d4ccb8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadow -->
+  <ellipse cx="160" cy="160" rx="76" ry="14" fill="#ddd5c2"/>
+  <!-- Bowl -->
+  <path d="M84 96 Q88 160 160 162 Q232 160 236 96 Z" fill="#fffdf8" stroke="#c8bfa9" stroke-width="2"/>
+  <path d="M98 118 Q106 148 160 150 Q214 148 222 118" fill="none" stroke="#4a5d3b" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <!-- Rim & golden mung bean soup -->
+  <ellipse cx="160" cy="96" rx="76" ry="26" fill="#e6cfa0"/>
+  <ellipse cx="160" cy="96" rx="68" ry="21" fill="#e2b94d"/>
+  <!-- Coconut cream swirl -->
+  <path d="M126 94 Q146 78 176 86 Q204 94 188 106 Q164 118 140 106 Q128 98 152 94 Q172 90 174 98" fill="none" stroke="#fffef9" stroke-width="9" stroke-linecap="round"/>
+  <!-- Mung bean pearls -->
+  <circle cx="122" cy="100" r="4" fill="#cfa030"/>
+  <circle cx="196" cy="92" r="3.5" fill="#cfa030"/>
+  <circle cx="176" cy="108" r="3.5" fill="#cfa030"/>
+  <circle cx="144" cy="84" r="3" fill="#cfa030"/>
+  <!-- Pandan leaf accent -->
+  <path d="M198 84 Q224 46 254 44 Q236 74 206 90 Z" fill="#4f7c3c"/>
+  <line x1="204" y1="86" x2="246" y2="50" stroke="#76a25c" stroke-width="2"/>
+  <!-- Porcelain spoon -->
+  <path d="M126 88 L88 54" stroke="#b85838" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="128" cy="92" rx="14" ry="8" transform="rotate(30 128 92)" fill="#fffdf8" stroke="#b85838" stroke-width="1.5"/>
+  <!-- Sesame specks -->
+  <circle cx="160" cy="96" r="1.5" fill="#8f6b32"/>
+  <circle cx="166" cy="92" r="1.5" fill="#8f6b32"/>
+  <circle cx="152" cy="102" r="1.5" fill="#8f6b32"/>
+</svg>

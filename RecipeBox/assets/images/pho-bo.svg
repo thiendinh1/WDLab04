@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f3eee2"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#d4ccb8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Steam -->
+  <path d="M126 52 Q120 40 128 30 Q134 22 128 14" fill="none" stroke="#c8bfa9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M160 48 Q154 36 162 26 Q168 18 162 10" fill="none" stroke="#b9c2aa" stroke-width="3" stroke-linecap="round"/>
+  <path d="M194 52 Q188 40 196 30 Q202 22 196 14" fill="none" stroke="#c8bfa9" stroke-width="3" stroke-linecap="round"/>
+  <!-- Plate shadow -->
+  <ellipse cx="160" cy="166" rx="84" ry="12" fill="#dfd7c6"/>
+  <!-- Bowl -->
+  <path d="M68 96 Q70 166 160 168 Q250 166 252 96 Z" fill="#4a5d3b"/>
+  <path d="M84 108 Q88 152 160 156 Q200 156 226 138" fill="none" stroke="#627850" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <rect x="128" y="162" width="64" height="10" rx="4" fill="#38472c"/>
+  <!-- Rim & Broth -->
+  <ellipse cx="160" cy="96" rx="92" ry="30" fill="#fffdf8"/>
+  <ellipse cx="160" cy="96" rx="82" ry="24" fill="#d9a55b"/>
+  <ellipse cx="160" cy="94" rx="74" ry="19" fill="#e6be78"/>
+  <!-- Rice noodles -->
+  <path d="M104 94 Q130 82 158 94 T214 92" fill="none" stroke="#fbf5e6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M110 100 Q138 110 166 98 T208 100" fill="none" stroke="#f7eed7" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M120 88 Q145 78 175 88" fill="none" stroke="#fffdf5" stroke-width="4" stroke-linecap="round"/>
+  <!-- Beef slices -->
+  <ellipse cx="132" cy="88" rx="20" ry="9" transform="rotate(-12 132 88)" fill="#9c4327"/>
+  <ellipse cx="132" cy="88" rx="14" ry="5" transform="rotate(-12 132 88)" fill="#b85838"/>
+  <ellipse cx="172" cy="96" rx="22" ry="9" transform="rotate(8 172 96)" fill="#8e3b22"/>
+  <ellipse cx="172" cy="96" rx="15" ry="5" transform="rotate(8 172 96)" fill="#b35436"/>
+  <!-- Scallions & herbs -->
+  <circle cx="152" cy="86" r="3" fill="#4a7039"/>
+  <circle cx="162" cy="82" r="2.8" fill="#5b8447"/>
+  <circle cx="148" cy="100" r="2.5" fill="#4a7039"/>
+  <circle cx="192" cy="88" r="3" fill="#5b8447"/>
+  <path d="M196 86 Q208 78 214 90 Q202 96 196 86 Z" fill="#4a6b35"/>
+  <!-- Lime wedge -->
+  <path d="M210 100 L226 95 A14 14 0 0 1 214 112 Z" fill="#7c9c43"/>
+  <path d="M212 100 L223 97 A10 10 0 0 1 215 109 Z" fill="#c9dd7b"/>
+  <!-- Chopsticks -->
+  <line x1="205" y1="74" x2="294" y2="34" stroke="#8a5a36" stroke-width="5" stroke-linecap="round"/>
+  <line x1="212" y1="84" x2="298" y2="50" stroke="#704728" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

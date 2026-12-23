@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#eff2e6"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#cdd4be" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadows -->
+  <ellipse cx="144" cy="168" rx="48" ry="10" fill="#d5dcc6"/>
+  <ellipse cx="222" cy="162" rx="34" ry="9" fill="#d5dcc6"/>
+  <!-- Smoothie glass -->
+  <path d="M106 72 L182 72 L172 162 Q144 170 116 162 Z" fill="#fffdf8" stroke="#c3ccb5" stroke-width="2"/>
+  <!-- Creamy avocado smoothie -->
+  <path d="M109 78 L179 78 L170 158 Q144 166 118 158 Z" fill="#9cc267"/>
+  <path d="M118 78 L148 78 L142 158 Q128 158 118 154 Z" fill="#b4d47e" opacity="0.55"/>
+  <!-- Whipped / condensed milk swirl -->
+  <ellipse cx="144" cy="76" rx="36" ry="10" fill="#c7e092"/>
+  <path d="M126 74 Q144 64 162 74 Q144 82 126 74 Z" fill="#faf6ea"/>
+  <!-- Straw -->
+  <line x1="154" y1="78" x2="176" y2="26" stroke="#b85838" stroke-width="6" stroke-linecap="round"/>
+  <!-- Half avocado beside glass -->
+  <ellipse cx="222" cy="134" rx="28" ry="34" transform="rotate(14 222 134)" fill="#496634"/>
+  <ellipse cx="220" cy="134" rx="23" ry="29" transform="rotate(14 220 134)" fill="#cfe082"/>
+  <ellipse cx="218" cy="136" rx="17" ry="22" transform="rotate(14 218 136)" fill="#e3eba6"/>
+  <!-- Avocado pit -->
+  <circle cx="218" cy="144" r="11" fill="#82502f"/>
+  <circle cx="214" cy="140" r="3" fill="#ad754c"/>
+  <!-- Glass highlight -->
+  <line x1="120" y1="88" x2="126" y2="152" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+</svg>

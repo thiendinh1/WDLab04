@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f7f0e4"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#dccdb7" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadow -->
+  <ellipse cx="160" cy="158" rx="96" ry="20" fill="#e2d5c1"/>
+  <!-- Dessert plate -->
+  <ellipse cx="160" cy="144" rx="96" ry="28" fill="#fffdf8" stroke="#cabda6" stroke-width="2"/>
+  <!-- Caramel puddle -->
+  <ellipse cx="160" cy="140" rx="68" ry="18" fill="#9c4c1b" opacity="0.88"/>
+  <ellipse cx="152" cy="138" rx="54" ry="12" fill="#b86024" opacity="0.7"/>
+  <!-- Custard body -->
+  <path d="M98 136 L116 68 Q160 56 204 68 L222 136 Q160 156 98 136 Z" fill="#f2c45a"/>
+  <path d="M114 78 Q120 120 108 136 Q132 146 154 146 L146 66 Q126 68 114 78 Z" fill="#f8d67a" opacity="0.65"/>
+  <!-- Caramel glossy cap -->
+  <path d="M116 68 Q160 54 204 68 L210 88 Q196 80 186 96 Q174 106 164 88 Q152 80 140 94 Q128 102 120 86 L112 86 Z" fill="#7d3610"/>
+  <ellipse cx="160" cy="68" rx="44" ry="12" fill="#9c4716"/>
+  <!-- Shine -->
+  <ellipse cx="144" cy="64" rx="16" ry="3.5" fill="#d98944" opacity="0.75"/>
+  <!-- Mint leaf -->
+  <path d="M162 56 Q174 34 196 42 Q182 60 162 56 Z" fill="#527a3b"/>
+  <path d="M158 58 Q144 40 130 50 Q144 64 158 58 Z" fill="#6b944f"/>
+  <!-- Coffee spoon hint -->
+  <line x1="214" y1="126" x2="262" y2="112" stroke="#8f8678" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="212" cy="126" rx="10" ry="5" transform="rotate(-16 212 126)" fill="#a89f90"/>
+</svg>

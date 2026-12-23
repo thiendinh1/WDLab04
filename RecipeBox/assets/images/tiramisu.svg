@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f4eee5"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#d4c7b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadow -->
+  <ellipse cx="160" cy="158" rx="96" ry="20" fill="#dfd5c8"/>
+  <!-- Plate -->
+  <ellipse cx="160" cy="144" rx="98" ry="28" fill="#fffdf8" stroke="#c8bfb2" stroke-width="2"/>
+  <!-- Tiramisu slice (isometric block) -->
+  <!-- Front face layers -->
+  <polygon points="94,96 178,118 178,148 94,126" fill="#f6ecda"/>
+  <!-- Coffee ladyfinger layer 1 -->
+  <polygon points="94,116 178,138 178,148 94,126" fill="#6b4129"/>
+  <!-- Mascarpone middle -->
+  <polygon points="94,108 178,130 178,138 94,116" fill="#fbf4e6"/>
+  <!-- Coffee ladyfinger layer 2 -->
+  <polygon points="94,98 178,120 178,130 94,108" fill="#7c4e33"/>
+  <!-- Cream top layer edge -->
+  <polygon points="94,90 178,112 178,120 94,98" fill="#fff9ee"/>
+  <!-- Side face layers -->
+  <polygon points="178,112 228,88 228,124 178,148" fill="#e8dcc6"/>
+  <polygon points="178,138 228,114 228,124 178,148" fill="#593521"/>
+  <polygon points="178,120 228,96 228,106 178,130" fill="#694028"/>
+  <polygon points="178,112 228,88 228,96 178,120" fill="#f2e6cf"/>
+  <!-- Top face dusted with cocoa -->
+  <polygon points="94,90 144,66 228,88 178,112" fill="#5c3621"/>
+  <polygon points="102,90 144,70 220,88 178,108" fill="#6e4228"/>
+  <!-- Cocoa dusting texture -->
+  <circle cx="136" cy="84" r="1.8" fill="#462817"/>
+  <circle cx="158" cy="88" r="2" fill="#462817"/>
+  <circle cx="176" cy="84" r="1.6" fill="#462817"/>
+  <circle cx="148" cy="96" r="1.8" fill="#462817"/>
+  <circle cx="192" cy="92" r="1.5" fill="#462817"/>
+  <!-- Mascarpone rosette & coffee bean -->
+  <ellipse cx="160" cy="82" rx="14" ry="8" fill="#fffdf8"/>
+  <ellipse cx="160" cy="76" rx="9" ry="6" fill="#fffaf0"/>
+  <ellipse cx="160" cy="69" rx="6" ry="4" transform="rotate(-22 160 69)" fill="#4b2c1a"/>
+  <path d="M156 69 Q160 66 164 69" fill="none" stroke="#85583a" stroke-width="1"/>
+  <!-- Cocoa dusting on plate -->
+  <circle cx="218" cy="144" r="2.2" fill="#7c4e33" opacity="0.6"/>
+  <circle cx="230" cy="140" r="1.6" fill="#7c4e33" opacity="0.5"/>
+  <circle cx="102" cy="146" r="2" fill="#7c4e33" opacity="0.5"/>
+</svg>

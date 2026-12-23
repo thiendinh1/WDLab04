@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f3ede2"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#d4c7b4" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadows -->
+  <ellipse cx="146" cy="168" rx="54" ry="11" fill="#ded4c3"/>
+  <ellipse cx="222" cy="164" rx="22" ry="6" fill="#ded4c3"/>
+  <!-- Glass body -->
+  <path d="M104 68 L188 68 L178 164 Q146 172 114 164 Z" fill="#fffdf8" opacity="0.92" stroke="#c8bfa9" stroke-width="2"/>
+  <!-- Condensed milk layer at bottom -->
+  <path d="M112 138 Q146 144 180 138 L177 162 Q146 170 115 162 Z" fill="#f4e6c9"/>
+  <!-- Coffee + milk gradient effect (layered shapes) -->
+  <path d="M108 106 L184 106 L180 140 Q146 146 112 140 Z" fill="#9c633a"/>
+  <path d="M106 80 L186 80 L184 108 Q146 114 108 108 Z" fill="#4f2d19"/>
+  <!-- Ice cubes -->
+  <rect x="116" y="84" width="24" height="22" rx="4" transform="rotate(-12 116 84)" fill="#e8f0ec" opacity="0.72"/>
+  <rect x="148" y="80" width="26" height="22" rx="4" transform="rotate(10 148 80)" fill="#f0f5f2" opacity="0.75"/>
+  <rect x="132" y="108" width="24" height="22" rx="4" transform="rotate(6 132 108)" fill="#e6dcd0" opacity="0.5"/>
+  <!-- Glass rim -->
+  <ellipse cx="146" cy="68" rx="42" ry="8" fill="#fffdf8" stroke="#c8bfa9" stroke-width="1.8"/>
+  <ellipse cx="146" cy="68" rx="38" ry="6" fill="#4a2a16"/>
+  <!-- Phin filter resting on side -->
+  <rect x="198" y="146" width="48" height="14" rx="4" fill="#9aa199"/>
+  <path d="M204 122 L240 122 L244 148 L200 148 Z" fill="#b4bbb2"/>
+  <ellipse cx="222" cy="122" rx="18" ry="4" fill="#cfd5cd"/>
+  <circle cx="222" cy="116" r="4" fill="#909890"/>
+  <!-- Straw -->
+  <line x1="164" y1="88" x2="188" y2="28" stroke="#b85838" stroke-width="6" stroke-linecap="round"/>
+  <!-- Coffee drop highlight -->
+  <path d="M114 84 L120 156" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+</svg>

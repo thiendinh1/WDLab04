@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f3eee2"/>
+  <rect x="10" y="10" width="300" height="180" rx="14" fill="none" stroke="#d4ccb8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <!-- Shadow -->
+  <ellipse cx="160" cy="152" rx="98" ry="22" fill="#dfd7c6"/>
+  <!-- Deep pasta plate -->
+  <ellipse cx="160" cy="126" rx="98" ry="42" fill="#fffdf8" stroke="#c8bfa9" stroke-width="2"/>
+  <ellipse cx="160" cy="124" rx="74" ry="30" fill="#efe4c9"/>
+  <!-- Spaghetti swirls -->
+  <path d="M100 124 Q130 94 164 114 T220 116" fill="none" stroke="#e4b34c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M104 134 Q136 108 168 128 T216 128" fill="none" stroke="#d8a138" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M116 112 Q150 92 184 110 T212 108" fill="none" stroke="#edc363" stroke-width="6" stroke-linecap="round"/>
+  <path d="M118 140 Q152 122 192 138" fill="none" stroke="#e4b34c" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Tomato Bolognese sauce -->
+  <ellipse cx="160" cy="116" rx="44" ry="20" fill="#b8442a"/>
+  <ellipse cx="158" cy="114" rx="34" ry="14" fill="#c95638"/>
+  <!-- Meatball / mince specks -->
+  <circle cx="144" cy="112" r="5" fill="#823420"/>
+  <circle cx="168" cy="116" r="5.5" fill="#7c2f1c"/>
+  <circle cx="156" cy="122" r="4.5" fill="#8c3923"/>
+  <circle cx="176" cy="108" r="3.5" fill="#8c3923"/>
+  <!-- Parmesan dots -->
+  <circle cx="148" cy="104" r="2" fill="#fbf3d7"/>
+  <circle cx="162" cy="102" r="2.2" fill="#fbf3d7"/>
+  <circle cx="172" cy="110" r="1.8" fill="#fbf3d7"/>
+  <circle cx="154" cy="114" r="1.8" fill="#fbf3d7"/>
+  <!-- Fresh basil leaves -->
+  <path d="M158 102 Q146 80 166 76 Q172 90 158 102 Z" fill="#4a6e37"/>
+  <path d="M162 102 Q178 86 190 98 Q176 110 162 102 Z" fill="#63894b"/>
+  <!-- Fork -->
+  <line x1="210" y1="68" x2="280" y2="38" stroke="#8a9186" stroke-width="5" stroke-linecap="round"/>
+  <path d="M210 68 L194 75 M212 72 L196 80 M208 64 L192 70" stroke="#8a9186" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
